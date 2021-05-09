@@ -1,1 +1,3 @@
-Welcome to the resistance-avalon wiki!
+# 概要
+# 役職
+# ルール
